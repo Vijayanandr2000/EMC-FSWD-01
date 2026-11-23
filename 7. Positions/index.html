@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Position</title>
+
+    <style>
+      body{
+        border: 5px solid red;
+        padding: 20px;
+
+        height: 200vh;
+      }
+      .item {
+        background-color: coral;
+        padding: 10px;
+        border: 1px solid black;
+      }
+
+      .static {
+        /* position: static; // default value */
+        top: 10px;
+      }
+
+      .relative{
+        position: relative;
+        top:10px;
+        left: 100px;
+        /* z-index: -1; */
+      }
+
+      .absolute{
+        position: absolute;
+        background-color: aqua;
+        /* position: absolute; */
+        top: 10px;
+      }
+
+      .parent{
+        position: relative;
+      }
+
+      h1{
+        position: absolute;
+        top:0px;
+        left: 30px
+      }
+
+      .fixed{
+        position: fixed;
+        /* bottom: ; */
+        /* margin-bottom: 50px; */
+      }
+
+      .sticky{
+        margin-top: 200px;
+        position: sticky;
+
+        top:0px;
+      }
+
+    </style>
+  </head>
+  <body>
+    <!-- <div class="static item">Static</div>
+
+    <div class="item relative">Relative</div>
+
+    <div class="item absolute">absolute</div> -->
+
+    <div class="item fixed">Fixed</div>
+
+    <div class="item sticky">sticky</div>
+
+   <!-- <div class="parent">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdX2pmZ035TM9mIAfKsUcI6yeHELXxrSXYx-mODT8dNw&s" alt="">
+
+    <h1>VIJAY</h1> -->
+   </div>
+  </body>
+</html>
