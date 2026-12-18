@@ -1,0 +1,15 @@
+.primary, .secondary {
+  background-color: salmon;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+}
+
+.secondary{
+background-color: red;
+}
+
+.primary:hover{
+  background-color: rgba(250, 128, 114, 0.618);
+  transition: all;
+}
