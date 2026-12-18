@@ -18,9 +18,13 @@ function Posts(){
   //   fetchAPI()
   // }, [])
 
+
+
   let {
     datas
   } = useFetchAPI("https://jsonplaceholder.typicode.com/posts")
+
+  console.log("re-render")
 
 
 
