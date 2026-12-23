@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple, focused task list to help you get things done."
+    />
+    <title>Little List — Your daily todo list</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="todo-card" aria-labelledby="page-title">
+        <header class="card-header">
+          <span class="eyebrow">A little more focus</span>
+          <h1 id="page-title">Your daily list<span aria-hidden="true">.</span></h1>
+          <p class="subtitle">Small steps make a big difference.</p>
+        </header>
+
+        <form class="add-form" id="add-form">
+          <label class="visually-hidden" for="task-input">Add a task</label>
+          <input
+            id="task-input"
+            name="task"
+            type="text"
+            placeholder="What needs to get done?"
+            maxlength="160"
+            autocomplete="off"
+            required
+          />
+          <button class="add-button" type="submit">
+            <span aria-hidden="true">+</span>
+            <span>Add task</span>
+          </button>
+        </form>
+
+        <div class="list-heading">
+          <h2>Today</h2>
+          <span class="task-count" id="task-count" aria-live="polite">0 tasks</span>
+        </div>
+
+        <ul class="task-list" id="task-list" aria-label="Your tasks"></ul>
+        <p class="empty-state" id="empty-state">
+          <span class="empty-icon" aria-hidden="true">✦</span>
+          Your list is clear. Add a task to get started.
+        </p>
+
+        <p class="card-footer">One thing at a time. You’ve got this.</p>
+      </section>
+    </main>
+  </body>
+</html>
